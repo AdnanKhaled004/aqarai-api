@@ -1,0 +1,1877 @@
+{
+ "owners": {
+  "owner-mostafa": {
+   "name": "Al Mostafa Real Estate",
+   "role": "Agent",
+   "initials": "AM",
+   "phone": "010 0000 0001"
+  },
+  "owner-nour": {
+   "name": "Al Nour Real Estate",
+   "role": "Agent",
+   "initials": "AN",
+   "phone": "010 0000 0002"
+  },
+  "owner-saeed": {
+   "name": "Mahmoud Saeed",
+   "role": "Owner",
+   "initials": "MS",
+   "phone": "011 0000 0003"
+  },
+  "owner-hana": {
+   "name": "Hana Adel",
+   "role": "Owner",
+   "initials": "HA",
+   "phone": "012 0000 0004"
+  }
+ },
+ "listings": [
+  {
+   "photos": 12,
+   "floor": 5,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 3,
+   "views": 312,
+   "owner_id": "owner-mostafa",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10428",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Nasr City",
+   "street": "Abbas El Akkad",
+   "price": 2850000,
+   "area_sqm": 145,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2500000,
+    "estimate": 2750000,
+    "high": 3000000,
+    "per_sqm": 18966,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Nasr City",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "145 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "5",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.03636363636363636,
+   "description": "145 m² apartment in Abbas El Akkad, Nasr City, 5th floor. 3 bedrooms and 2 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 0,
+   "bathrooms": 3,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 1,
+   "views": 88,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Garden",
+    "Parking",
+    "24/7 security",
+    "Club access"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10429",
+   "title": "Garden apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Sheikh Zayed",
+   "street": "First District",
+   "price": 4900000,
+   "area_sqm": 175,
+   "bedrooms": 3,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 4220000,
+    "estimate": 4640000,
+    "high": 5060000,
+    "per_sqm": 26514,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sheikh Zayed",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "175 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "—",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.05603448275862069,
+   "description": "175 m² apartment in First District, Sheikh Zayed, ground floor. 3 bedrooms and 3 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 1,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 2,
+   "views": 140,
+   "owner_id": "owner-saeed",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10430",
+   "title": "2-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Sidi Bishr",
+   "price": 1850000,
+   "area_sqm": 105,
+   "bedrooms": 2,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1420000,
+    "estimate": 1560000,
+    "high": 1700000,
+    "per_sqm": 14857,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sidi Bishr",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "105 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.1858974358974359,
+   "description": "105 m² apartment in Sidi Bishr, 3rd floor. 2 bedrooms and 1 bathroom. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 9,
+   "bathrooms": 3,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 4,
+   "views": 205,
+   "owner_id": "owner-hana",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10431",
+   "title": "Duplex for sale",
+   "transaction_type": "sale",
+   "property_type": "Duplex",
+   "district": "Smouha",
+   "street": "Fawzy Moaz",
+   "price": 4750000,
+   "area_sqm": 230,
+   "bedrooms": 4,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 4190000,
+    "estimate": 4600000,
+    "high": 5010000,
+    "per_sqm": 20000,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Smouha",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "230 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "9",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.03260869565217391,
+   "description": "230 m² duplex in Fawzy Moaz, Smouha, 9th floor. 4 bedrooms and 3 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 6,
+   "views": 260,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10432",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Nasr City",
+   "street": "10th District",
+   "price": 2700000,
+   "area_sqm": 150,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2360000,
+    "estimate": 2590000,
+    "high": 2820000,
+    "per_sqm": 17267,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Nasr City",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "150 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.04247104247104247,
+   "description": "150 m² apartment in 10th District, Nasr City, 2nd floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 2,
+   "payment": "Cash",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 8,
+   "views": 190,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10434",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Mohandessin",
+   "street": "Gameat El Dewal",
+   "price": 2650000,
+   "area_sqm": 135,
+   "bedrooms": 3,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2530000,
+    "estimate": 2780000,
+    "high": 3030000,
+    "per_sqm": 20593,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Mohandessin",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "135 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.046762589928057555,
+   "description": "135 m² apartment in Gameat El Dewal, Mohandessin, 2nd floor. 3 bedrooms and 2 bathrooms. Super lux finishing. Cash only. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 6,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 9,
+   "views": 175,
+   "owner_id": "owner-hana",
+   "amenities": [
+    "Sea view",
+    "Elevator",
+    "Balcony",
+    "Parking"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10436",
+   "title": "Sea-view apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Montaza",
+   "price": 2400000,
+   "area_sqm": 140,
+   "bedrooms": 3,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1970000,
+    "estimate": 2170000,
+    "high": 2370000,
+    "per_sqm": 15500,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Montaza",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "140 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "6",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.10599078341013825,
+   "description": "140 m² apartment in Montaza, 6th floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 4,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 2,
+   "views": 410,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.58,
+    "reasons": [
+     "Photos also appear in another listing in a different district",
+     "Price 31% below the model estimate"
+    ],
+    "reviewed": true
+   },
+   "owner_response": null,
+   "listing_id": "AQ-10437",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Faisal",
+   "street": "El Tawabek",
+   "price": 1200000,
+   "area_sqm": 150,
+   "bedrooms": 3,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1590000,
+    "estimate": 1750000,
+    "high": 1910000,
+    "per_sqm": 11667,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Faisal",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "150 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "4",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.3142857142857143,
+   "description": "150 m² apartment in El Tawabek, Faisal, 4th floor. 3 bedrooms and 2 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 1,
+   "bathrooms": 1,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 11,
+   "views": 150,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10438",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Maadi",
+   "street": "Zahraa El Maadi",
+   "price": 2700000,
+   "area_sqm": 125,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2720000,
+    "estimate": 2990000,
+    "high": 3260000,
+    "per_sqm": 23920,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Maadi",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "125 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "1",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.09698996655518395,
+   "description": "125 m² apartment in Zahraa El Maadi, Maadi, 1st floor. 3 bedrooms and 1 bathroom. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 7,
+   "views": 96,
+   "owner_id": "owner-saeed",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10439",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Sidi Gaber",
+   "price": 2100000,
+   "area_sqm": 118,
+   "bedrooms": 3,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1690000,
+    "estimate": 1860000,
+    "high": 2030000,
+    "per_sqm": 15763,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sidi Gaber",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "118 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.12903225806451613,
+   "description": "118 m² apartment in Sidi Gaber, 3rd floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 0,
+   "bathrooms": 4,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 12,
+   "views": 330,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Garden",
+    "Parking",
+    "24/7 security",
+    "Club access"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10440",
+   "title": "Standalone villa for sale",
+   "transaction_type": "sale",
+   "property_type": "Villa",
+   "district": "New Cairo",
+   "street": "Fifth Settlement",
+   "price": 12500000,
+   "area_sqm": 320,
+   "bedrooms": 5,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 10920000,
+    "estimate": 12000000,
+    "high": 13080000,
+    "per_sqm": 37500,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "New Cairo",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "320 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "—",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.041666666666666664,
+   "description": "320 m² villa in Fifth Settlement, New Cairo, ground floor. 5 bedrooms and 4 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 4,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 5,
+   "views": 220,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10441",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Heliopolis",
+   "street": "Roxy",
+   "price": 2700000,
+   "area_sqm": 138,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2460000,
+    "estimate": 2700000,
+    "high": 2940000,
+    "per_sqm": 19565,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Heliopolis",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "138 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "4",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0,
+   "description": "138 m² apartment in Roxy, Heliopolis, 4th floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 10,
+   "views": 140,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10442",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "6th of October",
+   "street": "El Hosary",
+   "price": 2950000,
+   "area_sqm": 165,
+   "bedrooms": 3,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2570000,
+    "estimate": 2820000,
+    "high": 3070000,
+    "per_sqm": 17091,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "6th of October",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "165 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.04609929078014184,
+   "description": "165 m² apartment in El Hosary, 6th of October, 2nd floor. 3 bedrooms and 2 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "published",
+   "listed_days_ago": 4,
+   "views": 133,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10443",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Nasr City",
+   "street": "Zahraa Nasr City",
+   "price": 2950000,
+   "area_sqm": 160,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2520000,
+    "estimate": 2770000,
+    "high": 3020000,
+    "per_sqm": 17313,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Nasr City",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "160 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.06498194945848375,
+   "description": "160 m² apartment in Zahraa Nasr City, Nasr City, 3rd floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 4,
+   "bathrooms": 2,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "published",
+   "listed_days_ago": 2,
+   "views": 280,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10450",
+   "title": "Furnished apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "Dokki",
+   "street": "El Tahrir",
+   "price": 18000,
+   "area_sqm": 120,
+   "bedrooms": 2,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "rent",
+    "low": 17900,
+    "estimate": 19700,
+    "high": 21500,
+    "per_sqm": 164,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Dokki",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "120 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "4",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.08629441624365482,
+   "description": "120 m² apartment in El Tahrir, Dokki, 4th floor. 2 bedrooms and 2 bathrooms. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 2,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Semi-furnished",
+   "status": "published",
+   "listed_days_ago": 6,
+   "views": 160,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10451",
+   "title": "3-bed apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "Maadi",
+   "street": "Degla",
+   "price": 25000,
+   "area_sqm": 160,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "rent",
+    "low": 22500,
+    "estimate": 24700,
+    "high": 26900,
+    "per_sqm": 154,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Maadi",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "160 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Semi-furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.012145748987854251,
+   "description": "160 m² apartment in Degla, Maadi, 2nd floor. 3 bedrooms and 2 bathrooms. Semi-furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 1,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "published",
+   "listed_days_ago": 3,
+   "views": 90,
+   "owner_id": "owner-saeed",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10452",
+   "title": "Studio for rent",
+   "transaction_type": "rent",
+   "property_type": "Studio",
+   "district": "Sidi Gaber",
+   "price": 6500,
+   "area_sqm": 55,
+   "bedrooms": 1,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "rent",
+    "low": 5600,
+    "estimate": 6200,
+    "high": 6800,
+    "per_sqm": 113,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sidi Gaber",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "55 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.04838709677419355,
+   "description": "55 m² studio in Sidi Gaber, 3rd floor. 1 bedroom and 1 bathroom. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 1,
+   "bathrooms": 3,
+   "payment": null,
+   "rental_term": "Yearly",
+   "finishing_status": null,
+   "furnishing": "Unfurnished",
+   "status": "published",
+   "listed_days_ago": 9,
+   "views": 120,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10453",
+   "title": "Family apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "New Cairo",
+   "price": 28000,
+   "area_sqm": 180,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "rent",
+    "low": 24600,
+    "estimate": 27000,
+    "high": 29400,
+    "per_sqm": 150,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "New Cairo",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "180 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Unfurnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "1",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.037037037037037035,
+   "description": "180 m² apartment in New Cairo, 1st floor. 3 bedrooms and 3 bathrooms. Unfurnished, yearly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 5,
+   "bathrooms": 2,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "published",
+   "listed_days_ago": 1,
+   "views": 75,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10454",
+   "title": "2-bed apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "Heliopolis",
+   "price": 16500,
+   "area_sqm": 110,
+   "bedrooms": 2,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "rent",
+    "low": 14700,
+    "estimate": 16100,
+    "high": 17500,
+    "per_sqm": 146,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Heliopolis",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "110 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "5",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.024844720496894408,
+   "description": "110 m² apartment in Heliopolis, 5th floor. 2 bedrooms and 2 bathrooms. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 4,
+   "bathrooms": 2,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "flagged",
+   "listed_days_ago": 1,
+   "views": 0,
+   "owner_id": "owner-mostafa",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.71,
+    "reasons": [
+     "Price 54% below the model estimate"
+    ]
+   },
+   "owner_response": "kept",
+   "listing_id": "AQ-10460",
+   "title": "Furnished apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "Dokki",
+   "price": 9000,
+   "area_sqm": 120,
+   "bedrooms": 2,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "rent",
+    "low": 17900,
+    "estimate": 19700,
+    "high": 21500,
+    "per_sqm": 164,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Dokki",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "120 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "4",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.5431472081218274,
+   "description": "120 m² apartment in Dokki, 4th floor. 2 bedrooms and 2 bathrooms. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 1,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "pending",
+   "listed_days_ago": 0,
+   "views": 0,
+   "owner_id": "owner-mostafa",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10461",
+   "title": "Studio for rent",
+   "transaction_type": "rent",
+   "property_type": "Studio",
+   "district": "Sidi Gaber",
+   "price": 9500,
+   "area_sqm": 60,
+   "bedrooms": 1,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "rent",
+    "low": 6100,
+    "estimate": 6700,
+    "high": 7300,
+    "per_sqm": 112,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sidi Gaber",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "60 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.417910447761194,
+   "description": "60 m² studio in Sidi Gaber, 2nd floor. 1 bedroom and 1 bathroom. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "rejected",
+   "listed_days_ago": 6,
+   "views": 0,
+   "owner_id": "owner-mostafa",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.66,
+    "reasons": [
+     "Price 47% below the model estimate"
+    ]
+   },
+   "owner_response": "kept",
+   "listing_id": "AQ-10462",
+   "title": "2-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Mohandessin",
+   "price": 1100000,
+   "area_sqm": 110,
+   "bedrooms": 2,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1900000,
+    "estimate": 2090000,
+    "high": 2280000,
+    "per_sqm": 19000,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Mohandessin",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "110 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.47368421052631576,
+   "description": "110 m² apartment in Mohandessin, 3rd floor. 2 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 7,
+   "bathrooms": 3,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "sold",
+   "listed_days_ago": 40,
+   "views": 711,
+   "owner_id": "owner-mostafa",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10463",
+   "title": "Duplex for sale",
+   "transaction_type": "sale",
+   "property_type": "Duplex",
+   "district": "Smouha",
+   "price": 4650000,
+   "area_sqm": 220,
+   "bedrooms": 4,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 4100000,
+    "estimate": 4500000,
+    "high": 4910000,
+    "per_sqm": 20455,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Smouha",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "220 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "7",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.03333333333333333,
+   "description": "220 m² duplex in Smouha, 7th floor. 4 bedrooms and 3 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 4,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Super lux",
+   "furnishing": null,
+   "status": "flagged",
+   "listed_days_ago": 0,
+   "views": 120,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.94,
+    "reasons": [
+     "Photos reused in 3 other listings",
+     "Price 40% below the model estimate"
+    ]
+   },
+   "owner_response": "kept",
+   "listing_id": "AQ-10470",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Faisal",
+   "price": 1050000,
+   "area_sqm": 150,
+   "bedrooms": 3,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1590000,
+    "estimate": 1750000,
+    "high": 1910000,
+    "per_sqm": 11667,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Faisal",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "150 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Super lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "4",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.4,
+   "description": "150 m² apartment in Faisal, 4th floor. 3 bedrooms and 2 bathrooms. Super lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 1,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "flagged",
+   "listed_days_ago": 0,
+   "views": 120,
+   "owner_id": "owner-saeed",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.87,
+    "reasons": [
+     "Price 278% above the model estimate",
+     "Suspicious wording in the description"
+    ]
+   },
+   "owner_response": "kept",
+   "listing_id": "AQ-10471",
+   "title": "2-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Sidi Bishr",
+   "price": 5900000,
+   "area_sqm": 105,
+   "bedrooms": 2,
+   "governorate": "Alexandria",
+   "price_estimate": {
+    "model": "sale",
+    "low": 1420000,
+    "estimate": 1560000,
+    "high": 1700000,
+    "per_sqm": 14857,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Sidi Bishr",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "105 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 2.782051282051282,
+   "description": "105 m² apartment in Sidi Bishr, 3rd floor. 2 bedrooms and 1 bathroom. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 0,
+   "bathrooms": 4,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "flagged",
+   "listed_days_ago": 1,
+   "views": 120,
+   "owner_id": "owner-hana",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.81,
+    "reasons": [
+     "Price unrealistic for the property type and size"
+    ]
+   },
+   "owner_response": null,
+   "listing_id": "AQ-10472",
+   "title": "Villa for sale",
+   "transaction_type": "sale",
+   "property_type": "Villa",
+   "district": "New Cairo",
+   "price": 2100000,
+   "area_sqm": 300,
+   "bedrooms": 5,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 9420000,
+    "estimate": 10350000,
+    "high": 11280000,
+    "per_sqm": 34500,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "New Cairo",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "300 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "—",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.7971014492753623,
+   "description": "300 m² villa in New Cairo, ground floor. 5 bedrooms and 4 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 2,
+   "bathrooms": 1,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "flagged",
+   "listed_days_ago": 1,
+   "views": 120,
+   "owner_id": "owner-nour",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": {
+    "score": 0.64,
+    "reasons": [
+     "5 bedrooms in 60 m² — inconsistent details"
+    ]
+   },
+   "owner_response": null,
+   "listing_id": "AQ-10473",
+   "title": "Furnished apartment for rent",
+   "transaction_type": "rent",
+   "property_type": "Apartment",
+   "district": "Dokki",
+   "price": 4000,
+   "area_sqm": 60,
+   "bedrooms": 5,
+   "governorate": "Giza",
+   "price_estimate": {
+    "model": "rent",
+    "low": 8900,
+    "estimate": 9800,
+    "high": 10700,
+    "per_sqm": 163,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Dokki",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "60 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "2",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.5918367346938775,
+   "description": "60 m² apartment in Dokki, 2nd floor. 5 bedrooms and 1 bathroom. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 1,
+   "bathrooms": 1,
+   "payment": null,
+   "rental_term": "Monthly",
+   "finishing_status": null,
+   "furnishing": "Furnished",
+   "status": "pending",
+   "listed_days_ago": 0,
+   "views": 120,
+   "owner_id": "owner-saeed",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": "edited",
+   "listing_id": "AQ-10474",
+   "title": "Studio for rent",
+   "transaction_type": "rent",
+   "property_type": "Studio",
+   "district": "Nasr City",
+   "price": 6000,
+   "area_sqm": 50,
+   "bedrooms": 1,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "rent",
+    "low": 6300,
+    "estimate": 6900,
+    "high": 7500,
+    "per_sqm": 138,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Nasr City",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "50 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Furnishing",
+      "value": "Furnished",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "1",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": -0.13043478260869565,
+   "description": "50 m² studio in Nasr City, 1st floor. 1 bedroom and 1 bathroom. Furnished, monthly contract. Close to transport and services."
+  },
+  {
+   "photos": 8,
+   "floor": 3,
+   "bathrooms": 2,
+   "payment": "Cash or installments",
+   "rental_term": null,
+   "finishing_status": "Lux",
+   "furnishing": null,
+   "status": "pending",
+   "listed_days_ago": 0,
+   "views": 120,
+   "owner_id": "owner-hana",
+   "amenities": [
+    "Elevator",
+    "Parking",
+    "24/7 security",
+    "Balcony",
+    "Fitted kitchen"
+   ],
+   "risk_flag": null,
+   "owner_response": null,
+   "listing_id": "AQ-10475",
+   "title": "3-bed apartment for sale",
+   "transaction_type": "sale",
+   "property_type": "Apartment",
+   "district": "Maadi",
+   "price": 3300000,
+   "area_sqm": 130,
+   "bedrooms": 3,
+   "governorate": "Cairo",
+   "price_estimate": {
+    "model": "sale",
+    "low": 2850000,
+    "estimate": 3130000,
+    "high": 3410000,
+    "per_sqm": 24077,
+    "drivers": [
+     {
+      "label": "District",
+      "value": "Maadi",
+      "weight": 0.85
+     },
+     {
+      "label": "Size",
+      "value": "130 m²",
+      "weight": 0.55
+     },
+     {
+      "label": "Finishing",
+      "value": "Lux",
+      "weight": 0.5
+     },
+     {
+      "label": "Floor",
+      "value": "3",
+      "weight": 0.25
+     }
+    ]
+   },
+   "price_gap": 0.054313099041533544,
+   "description": "130 m² apartment in Maadi, 3rd floor. 3 bedrooms and 2 bathrooms. Lux finishing. Cash or installments accepted. Close to transport and services."
+  }
+ ]
+}
